@@ -1,7 +1,7 @@
 
-    h1,p {
-        text-align: center;
-    }
+h1,p {
+    text-align: center;
+}
 
 img {
     width: 30%;
@@ -88,7 +88,7 @@ a:hover {
 
 h1, h2, h3, p {
     text-align: center;
-    color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
     text-shadow: 5px 5px 10px burlywood ;
 }
 
@@ -120,7 +120,7 @@ body {
     background-size: cover;
 }
  table, tr, th, td {
-    border: 2px solid blueviolet;
+    border: 2px solid rgb(49, 6, 89);
     border-collapse: collapse;
     text-align: center;
     color: aliceblue;
@@ -128,7 +128,7 @@ body {
  }
 
  .list{
-    -webkit-text-fill-color: rgb(255, 255, 255);
+    -webkit-text-fill-color: rgb(29, 66, 188);
     margin-right: auto;
     margin-left: auto;
  }
@@ -161,7 +161,7 @@ body {
     margin-bottom: 50px;
     text-align: left;
 }
-.list li {
+.list {
     margin-top: 20px;
     color: black;
 }
@@ -178,4 +178,31 @@ button:hover {
     transform: scale(1.2, 1.2);
     background-color: rgb (219, 85, 75);
     cursor: pointer;
+}
+
+div.about {
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 30px;
+    background-color: blanchedalmond;
+    width: 80%;
+}
+
+.about {
+    text-align: left;
+    color: black;
+    padding: 10px;
+    width: 100%;
+}
+
+div.image-about {
+    margin-bottom: auto;
+    margin-top: auto;
+}
+
+img.about-us {
+    width: 300px;
 }
